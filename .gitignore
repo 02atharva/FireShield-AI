@@ -1,0 +1,21 @@
+# Python environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Database
+fireshield.db
+*.db
+
+# Temporary files
+temp/
+*.tmp
+detected_video.mp4
+fireshield_h264.mp4
+
+# System files
+.DS_Store
+Thumbs.db
